@@ -16,7 +16,7 @@ WhatsApp-inspired UI: Modern interface with WhatsApp's color scheme
 
 # Pages Overview
 
-1. Main Chat View (index.ejs)
+# Main Chat View (index.ejs)
 
 Displays all chat messages in a card-based layout
 
@@ -28,7 +28,7 @@ Features a "New Chat" button to create new messages
 
 Responsive design that works on mobile and desktop
 
-2. New Message Form (new.ejs)
+# New Message Form (new.ejs)
 Clean form to create new chat messages
 
 Fields for sender name, receiver name, and message content
@@ -39,7 +39,7 @@ Cancel button to return to the main view
 
 Form validation for all fields
 
-3. Edit Message Form (edit.ejs)
+# Edit Message Form (edit.ejs)
 
 Interface to modify existing messages
 
