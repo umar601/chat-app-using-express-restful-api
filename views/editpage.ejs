@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Message - WhatsApp</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/editpage.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <i class="fab fa-whatsapp logo"></i>
+            <h1>Edit Message</h1>
+        </div>
+        
+        <div class="user-info">
+            <h2>Editing message as <span style="color: #00a884;"><%= chat.sender %></span></h2>
+            <p>Make your changes and save to update</p>
+        </div>
+        
+        <div class="form-container">
+            <form action="http://localhost:8080/chat/<%=chat._id %>?_method=patch" method="post">
+                <div class="form-group">
+                    <label for="message">
+                        <i class="fas fa-edit" style="color: #00a884;"></i>
+                        Your Message
+                    </label>
+                    <textarea name="message" id="message" placeholder="Type your message here..." required><%= chat.message %></textarea>
+                </div>
+                
+                <div class="btn-group">
+                    <button type="submit" class="btn btn-save">
+                        <i class="fas fa-save"></i> Save Changes
+                    </button>
+                    <a href="http://localhost:8080/chat" class="btn btn-cancel">
+                        <i class="fas fa-times"></i> Cancel
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,147 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+        }
+        
+        body {
+            background: #3b4a54;
+            color: #e6e6e6;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 500px;
+            background: #111b21;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .header {
+            background: #00a884;
+            padding: 25px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .logo {
+            color: white;
+            font-size: 28px;
+        }
+        
+        h1 {
+            color: white;
+            font-weight: 500;
+            font-size: 22px;
+        }
+        
+        .form-container {
+            padding: 30px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #e6e6e6;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        input, textarea {
+            width: 100%;
+            padding: 14px 16px;
+            background: #2a3942;
+            border: 2px solid #2a3942;
+            border-radius: 8px;
+            font-size: 16px;
+            color: #e6e6e6;
+            transition: border 0.3s;
+        }
+        
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #00a884;
+        }
+        
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        input::placeholder, textarea::placeholder {
+            color: #8696a0;
+        }
+        
+        .btn-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 20px;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            border: none;
+            font-size: 16px;
+            flex: 1;
+        }
+        
+        .btn-send {
+            background: #00a884;
+            color: white;
+        }
+        
+        .btn-send:hover {
+            background: #06cf9f;
+            transform: translateY(-2px);
+        }
+        
+        .btn-cancel {
+            background: transparent;
+            color: #8696a0;
+            border: 1px solid #8696a0;
+            text-decoration: none;
+        }
+        
+        .btn-cancel:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                max-width: 100%;
+            }
+            
+            .form-container {
+                padding: 20px;
+            }
+            
+            .btn-group {
+                flex-direction: column;
+            }
+        }
+    
